@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment (track template only)
+.env*
+!.env.example
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Archives
+*.zip
+
+# Stray root artifacts (accidental npm/shell output)
+/vite
+/react-example@0.0.0
