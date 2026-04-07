@@ -22,3 +22,8 @@ Thumbs.db
 # Stray root artifacts (accidental npm/shell output)
 /vite
 /react-example@0.0.0
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
